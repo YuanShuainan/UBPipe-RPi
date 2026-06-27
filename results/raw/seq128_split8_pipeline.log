@@ -1,0 +1,14 @@
+UBPipe two-node ONNX pipeline completed
+Sequence length: 128
+Microbatch count: 100
+Maximum in-flight microbatches: 6
+Average hidden transfer: 0.376 MiB/microbatch
+Average Stage 0 compute: 941.462 ms
+Average Stage 1 compute: 628.922 ms
+First-result latency: 1719.503 ms
+Average microbatch latency: 1744.258 ms
+Pipeline wall time: 94959.790 ms
+Measured pipeline throughput: 1.053 samples/s
+Estimated steady-state upper bound: 1.062 samples/s
+Peak client RSS: 504.6 MiB
+NSP contains NaN: False

@@ -1,0 +1,8 @@
+sequence_length,method,split,stage0_ms,stage1_ms,first_result_ms,average_microbatch_latency_ms,max_inflight,samples,wall_ms,throughput_samples_s,estimated_upper_bound,peak_client_rss_mib,note
+32,Single-node full ONNX,-,,,399.996,399.996,,1,399.996,2.5,,786.3,Single-node baseline
+32,Two-node sequential partition,6/6,190.95,265.777,515.59,515.59,1,1,515.59,1.94,,,Sequential request baseline
+32,UBPipe fixed split,6/6,179.89,229.599,514.019,698.619,4,8,2129.75,3.756,4.347,415.1,Asynchronous pipeline
+128,Single-node full ONNX,-,,,1584.91,1584.91,,1,1584.91,0.631,,828.3,Single-node baseline
+128,UBPipe fixed split,6/6,692.314,892.828,1748.578,3142.865,4,20,18847.334,1.061,1.119,412.2,Initial fixed split; only 20 measured samples
+128,UBPipe online candidate,8/4,941.462,628.922,1719.503,1744.258,6,100,94959.79,1.053,1.062,504.6,Offline scheduler originally selected split 8
+128,UBPipe refined,7/5,821.127,761.285,1738.39,1784.87,2,100,90128.234,1.11,1.218,463.9,Best measured deployment

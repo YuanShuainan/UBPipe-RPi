@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "scheduler": "UBPipe-RPi offline profile + online refinement",
+  "selection_policy": "measured throughput with latency tie-break",
+  "selected": {
+    "split_layer": 7,
+    "microbatch_size": 1,
+    "stage0_model_name": "split_07_stage0.onnx",
+    "stage1_model_name": "split_07_stage1.onnx",
+    "recommended_max_inflight": 2,
+    "measured_pipeline_throughput": 1.11,
+    "measured_stage0_ms": 821.127,
+    "measured_stage1_ms": 761.285,
+    "measured_first_result_ms": 1738.39,
+    "measured_average_microbatch_latency_ms": 1784.87,
+    "measured_peak_client_rss_mib": 463.9,
+    "online_refined": true,
+    "inflight_tuned": true
+  },
+  "experiment": {
+    "date": "2026-06-27",
+    "sequence_length": 128,
+    "node0": "Raspberry Pi 4, 4 CPU cores, about 3.7 GiB RAM",
+    "node1": "Raspberry Pi 4, 4 CPU cores, about 3.7 GiB RAM",
+    "runtime": "ONNX Runtime CPUExecutionProvider",
+    "network": "Wi-Fi LAN"
+  }
+}

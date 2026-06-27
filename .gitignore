@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Large model artifacts
+*.onnx
+*.pt
+*.pth
+*.bin
+models/*
+!models/.gitkeep
+!models/candidates/.gitkeep
+
+# Runtime and generated profiles
+run/
+*.pid.json
+node0_stage0_profile.json
+node1_stage1_profile.json
+network_profile.json
+scheduler_candidates.csv
+selected_config.json
+online_refinement.json
+inflight_tuning.json
+system_info*.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

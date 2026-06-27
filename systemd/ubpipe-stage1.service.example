@@ -1,0 +1,21 @@
+[Unit]
+Description=UBPipe-RPi Stage1 inference server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=lxx
+WorkingDirectory=/home/lxx/workspace/UBPipe-RPi
+ExecStart=/home/lxx/workspace/UBPipe-RPi/.venv/bin/python \
+  /home/lxx/workspace/UBPipe-RPi/tools/run_selected_stage1.py \
+  --config /home/lxx/workspace/UBPipe-RPi/selected_config.json \
+  --models-dir /home/lxx/workspace/UBPipe-RPi/models/candidates \
+  --host 0.0.0.0 --port 5000 --threads 4
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
